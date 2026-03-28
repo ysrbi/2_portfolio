@@ -1,0 +1,28 @@
+# title: Your awesome title
+# email: your-email@example.com
+# description: >- # this means to ignore newlines until "baseurl:"
+#   Write an awesome description for your new site here. You can edit this
+#   line in _config.yml. It will appear in your document head meta (for
+#   Google search results) and in your feed.xml site description.
+# baseurl: "/W-POR-100-LIL-1-1-portfolio-11"
+# url: "https://verbose-chainsaw-qm6442e.pages.github.io"
+# # twitter_username: jekyllrb
+# # github_username: jekyll
+# permalink: pretty
+# collections:
+#   projects:
+#     output: true
+#     permalink: /projects/:path/
+
+title: Mon Portfolio
+email: yousra.rpro@gmail.com
+description: >-
+  Portfolio de Yousra, Développeuse spécialisé en intégration web moderne. Découvrez mes projets réalisés avec Tailwind CSS et Jekyll, alliant design innovant et performances optimales.
+baseurl: ""
+url: "https://verbose-chainsaw-qm6442e.pages.github.io"
+permalink: pretty
+
+collections:
+  projects:
+    output: true
+    permalink: /projects/:path/

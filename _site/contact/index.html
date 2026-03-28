@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Portfolio de Yousra, Développeuse spécialisé en intégration web moderne. Découvrez mes projets réalisés avec Tailwind CSS et Jekyll, alliant design innovant et performances optimales."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap"
+      rel="stylesheet"
+    />
+    <title>contact</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['"DM Sans"', "sans-serif"],
+              terminal: ['"Space Mono"', "monospace"],
+            },
+            keyframes: {
+              typing: {
+                from: { width: "0" },
+                to: { width: "100%" },
+              },
+              blink: {
+                "50%": { borderColor: "transparent" },
+              },
+            },
+            animation: {
+              typewriter:
+                "typing 3.5s steps(30, end), blink .75s step-end infinite",
+            },
+          },
+        },
+      };
+    </script>
+  </head>
+  <body class="bg-black scroll-smooth">
+    <main><!-- header -->
+<header class="relative z-30 pl-4 pr-4 flex justify-between items-center w-full h-[5rem]">
+      <h1 class="font-bold text-xl text-white">
+        <p>Mon Portfolio_</p>
+
+      </h1>
+      <nav class="space-x-4 flex flex-row justify-center items-center">
+        <a href="/" class="text-white hover:text-cyan-400 transition-all duration-300 hover:scale-110">
+          <p><strong>[ Accueil ]</strong></p>
+
+        </a>
+        <a href="/about/" class="text-white hover:text-cyan-400 transition-all duration-300 hover:scale-110">
+          <p><strong>[ À propos ]</strong></p>
+
+        </a>
+        <a href="/projects/" class="text-white hover:text-cyan-400 transition-all duration-300 hover:scale-110">
+          <p><strong>[ Mes Projets ]</strong></p>
+
+        </a>
+        <a href="/contact/" class="text-white hover:text-cyan-400 transition-all duration-300 hover:scale-110">
+          <p><strong>[ Contact ]</strong></p>
+
+        </a>
+      </nav>
+    </header>
+<!-- fin header -->
+
+<!-- video -->
+
+<div class="fixed inset-0 w-full h-full z-0">
+      <video autoplay="" loop="" muted="" playsinline="" class="w-full h-full object-cover">
+        <source src="/assets/background.mp4" type="video/mp4" />
+      </video>
+</div>
+<!-- fin video -->
+
+<!-- form -->
+
+<form class="h-auto pc:min-h-screen py-16 pc:py-20 px-4 flex flex-col justify-center items-center gap-y-10">
+      <h2 class="contact-title mobile:text-[30px] tablette:text-[36px] text-[45px] font-mono font-bold text-cyan-400 tracking-tighter z-10 uppercase">
+        <p><strong>[ ME_CONTACTER ]</strong></p>
+
+      </h2>
+      <div class="line-contact z-10">
+        <hr class="line w-[100px] h-[5px] bg-cyan-500 border-none -mt-6 shadow-[0_0_15px_rgba(6,182,212,0.8)]" />
+      </div>
+      <div class="name-email flex flex-col tablette:flex-row gap-6 w-full max-w-[900px] justify-between z-10">
+        <input class="name text-[16px] font-mono w-full h-[60px] bg-cyan-950/20 border-2 border-cyan-700 text-white placeholder-white p-4 outline-none transition-all focus:border-cyan-400 focus:bg-cyan-900/40 shadow-[4px_4px_0px_0px_rgba(6,182,212,0.3)]" type="text" placeholder="[ NOM ]" aria-label="Nom" name="nom" required="" />
+        <input class="email text-[16px] font-mono w-full h-[60px] bg-cyan-950/20 border-2 border-cyan-700 text-white placeholder-white p-4 outline-none transition-all focus:border-cyan-400 focus:bg-cyan-900/40 shadow-[4px_4px_0px_0px_rgba(6,182,212,0.3)]" type="email" placeholder="[ EMAIL ]" aria-label="Adresse email" name="email" required="" />
+      </div>
+      <textarea class="message text-[16px] font-mono w-full max-w-[900px] h-[250px] bg-cyan-950/20 border-2 border-cyan-700 text-white placeholder-white p-6 resize-none outline-none transition-all focus:border-cyan-400 focus:bg-cyan-900/40 shadow-[4px_4px_0px_0px_rgba(6,182,212,0.3)] z-10" placeholder="[ VOTRE_MESSAGE ]" aria-label="Votre message" name="message" rows="5" required="">
+      </textarea>
+      <button class="submit w-[220px] h-[60px] bg-cyan-950/40 text-cyan-400 font-mono font-bold text-lg border-2 border-cyan-500 shadow-[6px_6px_0px_0px_rgba(6,182,212,1)] hover:shadow-[3px_3px_0px_0px_rgba(6,182,212,1)] hover:translate-x-[3px] hover:translate-y-[3px] active:shadow-none active:translate-x-[6px] active:translate-y-[6px] transition-all duration-150 uppercase z-10" type="submit">
+        [ ENVOYER ]
+      </button>
+    </form>
+</main>
+  </body>
+</html>

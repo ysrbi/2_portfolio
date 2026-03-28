@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Portfolio de Yousra, Développeuse spécialisé en intégration web moderne. Découvrez mes projets réalisés avec Tailwind CSS et Jekyll, alliant design innovant et performances optimales."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap"
+      rel="stylesheet"
+    />
+    <title>mes projets</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['"DM Sans"', "sans-serif"],
+              terminal: ['"Space Mono"', "monospace"],
+            },
+            keyframes: {
+              typing: {
+                from: { width: "0" },
+                to: { width: "100%" },
+              },
+              blink: {
+                "50%": { borderColor: "transparent" },
+              },
+            },
+            animation: {
+              typewriter:
+                "typing 3.5s steps(30, end), blink .75s step-end infinite",
+            },
+          },
+        },
+      };
+    </script>
+  </head>
+  <body class=" scroll-smooth">
+    <main><!-- header -->
+<header class="relative z-30 pl-4 pr-4 flex justify-between items-center w-full h-[5rem]">
+      <h1 class="font-bold text-xl text-white">
+        <p>Mon Portfolio_</p>
+
+      </h1>
+      <nav class="space-x-4 flex flex-row justify-center items-center">
+        <a href="/" class="text-white hover:text-cyan-400 transition-all duration-300 hover:scale-110">
+          <p><strong>[ Accueil ]</strong></p>
+
+        </a>
+        <a href="/about/" class="text-white hover:text-cyan-400 transition-all duration-300 hover:scale-110">
+          <p><strong>[ À propos ]</strong></p>
+
+        </a>
+        <a href="/projects/" class="text-white hover:text-cyan-400 transition-all duration-300 hover:scale-110">
+          <p><strong>[ Mes Projets ]</strong></p>
+
+        </a>
+        <a href="/contact/" class="text-white hover:text-cyan-400 transition-all duration-300 hover:scale-110">
+          <p><strong>[ Contact ]</strong></p>
+
+        </a>
+      </nav>
+    </header>
+<!-- fin header -->
+
+<!-- video -->
+
+<div class="fixed inset-0 w-full h-full z-0">
+      <video autoplay="" loop="" muted="" playsinline="" class="w-full h-full object-cover">
+        <source src="/assets/background.mp4" type="video/mp4" />
+      </video>
+</div>
+<!-- fin video -->
+<div class="flex flex-col justify-center items-center inset-0 w-full h-full z-0 mb-[50px]">
+      <div class="first-rectangle h-auto min-w-full flex flex-col justify-center items-center">
+        <div class="container mobile:mt-4 tablette:mt-6 mt-8 mobile:gap-6 tablette:gap-8 gap-y-20 h-auto min-w-full flex flex-col justify-evenly items-center">
+          <div class="container-for-title z-10">
+            <h2 class="title-section mobile:text-[1.75rem] tablette:text-[2.13rem] text-[2.5rem] font-mono font-bold text-cyan-400 text-center px-4 tracking-tighter uppercase">
+              <p><strong>[ Mes_Projets ]</strong></p>
+
+            </h2>
+          </div>
+          <div class="card-container flex flex-col flex-wrap justify-center items-center mobile:gap-6 tablette:gap-8 gap-16 w-full max-w-[87.5rem] mx-auto px-4">
+            
+            <div class="card card1 mobile:w-full tablette:w-[65rem] w-[70rem] h-auto relative bg-cyan-950/20 backdrop-blur-md border-4 border-cyan-700 shadow-[12px_12px_0px_0px_rgba(6,182,212,0.4)]">
+              <div class="relative border-b-2 border-cyan-800 overflow-hidden">
+                <img class="h-auto w-full object-cover opacity-90 hover:opacity-100 transition-opacity duration-500" src="/assets/Klivio-TCSS.png" alt="Klivio - Tailwind CSS" />
+              </div>
+              <div class="description font-mono text-justify h-auto flex flex-col gap-y-[15px] p-8 text-white">
+                <span class="title-card font-mono font-bold text-[1.5rem] text-white leading-tight uppercase tracking-tight">
+                  <p><strong>Klivio - Tailwind CSS</strong></p>
+
+                </span>
+                <p class="description-formation font-mono text-sm leading-relaxed line-clamp-2">
+                  <p>Le projet consistait à réaliser l’intégration web de la page d’accueil de Klivio. - L’objectif était de transformer une maquette Figma en un site statique qui s’adapte à plusieurs formats d’écrans</p>
+
+                </p>
+                <div class="flex flex-row justify-start gap-8 mt-4 w-full">
+                  <a class="font-mono text-cyan-400 text-sm font-bold underline decoration-cyan-500 underline-offset-8 hover:text-white transition-colors" href="https://studious-adventure-jzj8qqo.pages.github.io/tailwind/">
+                    [ VOIR_PROJET ]
+                  </a>
+                  <a class="font-mono text-fuchsia-500 text-sm font-bold underline decoration-fuchsia-600 underline-offset-8 hover:text-white transition-colors" href="https://github.com/EpitechWebAcademiePromo2027/W-INT-100-LIL-1-1-integration-24/tree/main/tailwind">
+                    [ GITHUB_SRC ]
+                  </a>
+                   <span class="font-mono text-green-500 text-sm font-bold underline decoration-green-600 underline-offset-8" href="https://github.com/EpitechWebAcademiePromo2027/W-INT-100-LIL-1-1-integration-24/tree/main/tailwind">
+                    <p><strong>[ LANGAGES : HTML_CSS_TAILWIND-CSS ]</strong></p>
+
+                  </span>
+                </div>
+              </div>
+            </div>
+            
+            <div class="card card1 mobile:w-full tablette:w-[65rem] w-[70rem] h-auto relative bg-cyan-950/20 backdrop-blur-md border-4 border-cyan-700 shadow-[12px_12px_0px_0px_rgba(6,182,212,0.4)]">
+              <div class="relative border-b-2 border-cyan-800 overflow-hidden">
+                <img class="h-auto w-full object-cover opacity-90 hover:opacity-100 transition-opacity duration-500" src="/assets/LitLink.png" alt="LitLink" />
+              </div>
+              <div class="description font-mono text-justify h-auto flex flex-col gap-y-[15px] p-8 text-white">
+                <span class="title-card font-mono font-bold text-[1.5rem] text-white leading-tight uppercase tracking-tight">
+                  <p><strong>LitLink</strong></p>
+
+                </span>
+                <p class="description-formation font-mono text-sm leading-relaxed line-clamp-2">
+                  <p>LitLink est avant tout l’histoire de trois rêveurs – des amoureux des livres qui souhaitaient recréer en ligne la chaleur et l’atmosphère d’un café littéraire. Notre objectif ? Offrir à chacun un espace où la lecture devient une expérience à savourer, à partager et à vivre pleinement. Ici, chaque abonné trouve bien plus qu’un simple accès à des chefs-d’œuvre : c’est une porte ouverte sur un monde de découvertes, d’émotions et de rencontres. À travers nos sélections mensuelles, nos discussions littéraires et nos contenus exclusifs, nous avons à cœur de faire renaître le plaisir simple et apaisant de prendre le temps de lire. Car chaque lecture touche l’âme – à sa manière.</p>
+
+                </p>
+                <div class="flex flex-row justify-start gap-8 mt-4 w-full">
+                  <a class="font-mono text-cyan-400 text-sm font-bold underline decoration-cyan-500 underline-offset-8 hover:text-white transition-colors" href="">
+                    [ VOIR_PROJET ]
+                  </a>
+                  <a class="font-mono text-fuchsia-500 text-sm font-bold underline decoration-fuchsia-600 underline-offset-8 hover:text-white transition-colors" href="">
+                    [ GITHUB_SRC ]
+                  </a>
+                   <span class="font-mono text-green-500 text-sm font-bold underline decoration-green-600 underline-offset-8" href="">
+                    <p><strong>[ LANGAGES : HTML_CSS ]</strong></p>
+
+                  </span>
+                </div>
+              </div>
+            </div>
+            
+            <div class="card card1 mobile:w-full tablette:w-[65rem] w-[70rem] h-auto relative bg-cyan-950/20 backdrop-blur-md border-4 border-cyan-700 shadow-[12px_12px_0px_0px_rgba(6,182,212,0.4)]">
+              <div class="relative border-b-2 border-cyan-800 overflow-hidden">
+                <img class="h-auto w-full object-cover opacity-90 hover:opacity-100 transition-opacity duration-500" src="/assets/Klivio.png" alt="Klivio" />
+              </div>
+              <div class="description font-mono text-justify h-auto flex flex-col gap-y-[15px] p-8 text-white">
+                <span class="title-card font-mono font-bold text-[1.5rem] text-white leading-tight uppercase tracking-tight">
+                  <p><strong>Klivio</strong></p>
+
+                </span>
+                <p class="description-formation font-mono text-sm leading-relaxed line-clamp-2">
+                  <p>Le projet consistait à réaliser l’intégration web de la page d’accueil de Klivio. - L’objectif était de transformer une maquette Figma en un site statique qui s’adapte à plusieurs formats d’écrans</p>
+
+                </p>
+                <div class="flex flex-row justify-start gap-8 mt-4 w-full">
+                  <a class="font-mono text-cyan-400 text-sm font-bold underline decoration-cyan-500 underline-offset-8 hover:text-white transition-colors" href="https://studious-adventure-jzj8qqo.pages.github.io/html-css/">
+                    [ VOIR_PROJET ]
+                  </a>
+                  <a class="font-mono text-fuchsia-500 text-sm font-bold underline decoration-fuchsia-600 underline-offset-8 hover:text-white transition-colors" href="https://github.com/EpitechWebAcademiePromo2027/W-INT-100-LIL-1-1-integration-24/tree/main/html-css">
+                    [ GITHUB_SRC ]
+                  </a>
+                   <span class="font-mono text-green-500 text-sm font-bold underline decoration-green-600 underline-offset-8" href="https://github.com/EpitechWebAcademiePromo2027/W-INT-100-LIL-1-1-integration-24/tree/main/html-css">
+                    <p><strong>[ LANGAGES : HTML_CSS ]</strong></p>
+
+                  </span>
+                </div>
+              </div>
+            </div>
+            
+            <div class="card card1 mobile:w-full tablette:w-[65rem] w-[70rem] h-auto relative bg-cyan-950/20 backdrop-blur-md border-4 border-cyan-700 shadow-[12px_12px_0px_0px_rgba(6,182,212,0.4)]">
+              <div class="relative border-b-2 border-cyan-800 overflow-hidden">
+                <img class="h-auto w-full object-cover opacity-90 hover:opacity-100 transition-opacity duration-500" src="/assets/reft.png" alt="REFT" />
+              </div>
+              <div class="description font-mono text-justify h-auto flex flex-col gap-y-[15px] p-8 text-white">
+                <span class="title-card font-mono font-bold text-[1.5rem] text-white leading-tight uppercase tracking-tight">
+                  <p><strong>REFT</strong></p>
+
+                </span>
+                <p class="description-formation font-mono text-sm leading-relaxed line-clamp-2">
+                  <p>Le projet consistait à réaliser l’intégration web de la page d’accueil de Klivio. - L’objectif était de transformer une maquette Figma en un site statique qui s’adapte à plusieurs formats d’écrans</p>
+
+                </p>
+                <div class="flex flex-row justify-start gap-8 mt-4 w-full">
+                  <a class="font-mono text-cyan-400 text-sm font-bold underline decoration-cyan-500 underline-offset-8 hover:text-white transition-colors" href="">
+                    [ VOIR_PROJET ]
+                  </a>
+                  <a class="font-mono text-fuchsia-500 text-sm font-bold underline decoration-fuchsia-600 underline-offset-8 hover:text-white transition-colors" href="">
+                    [ GITHUB_SRC ]
+                  </a>
+                   <span class="font-mono text-green-500 text-sm font-bold underline decoration-green-600 underline-offset-8" href="">
+                    <p><strong>[ LANGAGES : HTML_CSS_JAVASCRIPT ]</strong></p>
+
+                  </span>
+                </div>
+              </div>
+            </div>
+            
+          </div>
+        </div>
+      </div>
+    </div>
+</main>
+  </body>
+</html>

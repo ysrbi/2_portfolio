@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Portfolio de Yousra, Développeuse spécialisé en intégration web moderne. Découvrez mes projets réalisés avec Tailwind CSS et Jekyll, alliant design innovant et performances optimales."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap"
+      rel="stylesheet"
+    />
+    <title>accueil</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['"DM Sans"', "sans-serif"],
+              terminal: ['"Space Mono"', "monospace"],
+            },
+            keyframes: {
+              typing: {
+                from: { width: "0" },
+                to: { width: "100%" },
+              },
+              blink: {
+                "50%": { borderColor: "transparent" },
+              },
+            },
+            animation: {
+              typewriter:
+                "typing 3.5s steps(30, end), blink .75s step-end infinite",
+            },
+          },
+        },
+      };
+    </script>
+  </head>
+  <body class="bg-black scroll-smooth">
+    <main><section>
+  <div class="fixed inset-0 w-full h-full z-0">
+    <video autoplay="" loop="" muted="" playsinline="" class="w-full h-full object-cover">
+      <source src="/assets/background.mp4" alt="C'est une video de fond avec des élements graphique qui ont une animation pulse" type="video/mp4" />
+    </video>
+  </div>
+</section>
+
+<section class="absolute z-1 w-auto min-w-full min-h-full max-w-full object-cover top-0 bg-black/20 flex flex-col justify-center items-center">
+  <div class="inline-block mb-[3rem]">
+    <h1 class="text-[5rem] font-terminal font-bold px-6 py-2 text-cyan-500 bg-cyan-950/20 border-4 border-cyan-700 shadow-[8px_8px_0px_0px_rgba(6,182,212,0.5)] overflow-hidden whitespace-nowrap animate-[typing_3.5s_steps(30,end)_forwards]">
+          <p><strong>[ Bienvenue_dans_mon_portfolio ]</strong></p>
+
+    </h1>
+  </div>
+  <a class="w-[10rem] h-[3rem] bg-cyan-950/40 text-cyan-500 font-terminal font-bold flex justify-center items-center border-2 border-solid border-cyan-500 shadow-[4px_4px_0px_0px_rgba(6,182,212,1)]  hover:translate-x-[2px] hover:translate-y-[2px] active:shadow-none active:translate-x-[4px] active:translate-y-[4px] transition-all duration-150 cursor-pointer active:bg-green-500 active:text-white" href="/about/">
+        <p><strong>[ Entrez ]</strong></p>
+
+  </a>
+</section>
+</main>
+  </body>
+</html>
